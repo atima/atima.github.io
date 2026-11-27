@@ -23,10 +23,14 @@ redirect_from:
 
 # Professional experience
 
+- June 2026 – present: Researcher
+  - [KO-EXPERIENCE](https://ko-experience.com/)
+  - Duties included: Leading end-to-end user research (usability testing, interviews, and workshops) for web and mobile apps to uncover user needs; collaborating with designers and stakeholders to align user insights with business goals and UI quality; and driving post-design delivery to clients by coordinating across developers and stakeholders, creating UAT checklists, and filling hands-on UI design and operational gaps.
 - January 2026 – present: Indie Game Developer (Solo Tech Lead)
+  - Self-employed
   - Duties included: Managing a project, designing user interface and user experience, and developing a 2D visual novel game using Unity
 - May 2023 – October 2025: Research fellow
-  - Singapore Institue of Technology ([SIT](https://www.singaporetech.edu.sg/)).
+  - Singapore Institute of Technology ([SIT](https://www.singaporetech.edu.sg/)).
   - Duties included: Designing, developing, and conducting user studies on mobile-friendly cartograms
   - Supervisor: Dr. Michael Gastner
 - Nov 2020 – Apr 2023: Postdoctoral researcher
